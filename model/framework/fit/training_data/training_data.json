@@ -1,0 +1,32 @@
+{
+  "eos_id": "eos5mnx",
+  "slug": "sand-shape-descriptor",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "unreleased",
+  "caveat": "SAND was trained on a 10-million-compound diverse subset of the Enamine REAL Database, labelled with 3D shape-alignment scores. The subset was not released, and Enamine's terms forbid redistributing REAL data, so nothing is stored.",
+  "licence_note": "No data is stored. The October record gives Enamine's terms of use (LicenseRef-Enamine-Terms-of-Use, https://enamine.net/terms-of-use) for the REAL data.",
+  "label_origin": "computed",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "enamine-real-sand",
+      "status": "unreleased",
+      "dataset_role": "supervised-pretraining",
+      "dataset": "Enamine REAL Database, 1% diverse subset; pairs labelled with ROSHAMBO2 3D shape-alignment scores (REAL release not stated)",
+      "n_compounds": 10000000,
+      "reason_code": "commercial",
+      "reason": "The authors did not release their subset, and Enamine's terms do not allow copies of REAL data.",
+      "evidence": "https://github.com/ersilia-os/eos5mnx model/framework/code/sand_predict.py; https://github.com/pfizer-opensource/SAND README + releases; paper summary https://lacuna.tiptreesystems.com/work/learning-compressed-shape-aware-molecular-representations-for-virtual-screening/wrk_b75812984eead3937eb639b4dbaa583c (openreview.net/forum?id=pB6WAdnRDR blocked by verification); https://enamine.net/terms-of-use",
+      "confidence": "medium",
+      "note": "Labels are ROSHAMBO2 shape-alignment scores computed for pairs. The October record gives two reasons, training subset not released and Enamine terms forbid redistribution; commercial is kept. ChEMBL was the external test set, not training data."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-23"
+  }
+}
